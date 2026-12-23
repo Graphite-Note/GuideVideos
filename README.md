@@ -7,7 +7,7 @@ Short, silent videos for the [Graphite](https://github.com/Graphite-Note/Graphit
 | File | What it is |
 | --- | --- |
 | `<topic>/<device>.mp4` | The clip: H.264, 30 frames a second, no sound track, at most 60 seconds and 2 MB |
-| `<topic>/<device>.jpg` | Its poster, shown before it plays |
+| `<topic>/<device>.jpg` | Its first picture, shown before it plays |
 | `<topic>/<device>.html` | Its page, which a lesson shows in a frame: the clip with the system's controls, no script, nothing from another site |
 | `videos.json` | Every clip with its topic, device, title, length, size and the Graphite commit it was recorded on |
 
