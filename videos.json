@@ -5,241 +5,241 @@
       "topic": "finding-anything",
       "device": "iphone",
       "title": "Finding anything",
-      "seconds": 21.7,
-      "bytes": 1445776,
+      "seconds": 29.7,
+      "bytes": 1773762,
       "width": 720,
-      "height": 1566,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
+      "height": 1688,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
     },
     {
       "topic": "finding-anything",
       "device": "ipad",
       "title": "Finding anything",
-      "seconds": 24.2,
-      "bytes": 1266928,
-      "width": 1280,
-      "height": 882,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
-    },
-    {
-      "topic": "finding-your-way-around",
-      "device": "iphone",
-      "title": "Finding your way around",
-      "seconds": 21.7,
-      "bytes": 1610281,
-      "width": 720,
-      "height": 1566,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
-    },
-    {
-      "topic": "finding-your-way-around",
-      "device": "ipad",
-      "title": "Finding your way around",
-      "seconds": 29.8,
-      "bytes": 1472971,
-      "width": 1280,
-      "height": 882,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
-    },
-    {
-      "topic": "folders-and-files",
-      "device": "iphone",
-      "title": "Folders and files",
       "seconds": 32.6,
-      "bytes": 2069842,
+      "bytes": 2065590,
+      "width": 1280,
+      "height": 978,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
+    },
+    {
+      "topic": "finding-your-way-around",
+      "device": "iphone",
+      "title": "Finding your way around",
+      "seconds": 29.1,
+      "bytes": 1976707,
       "width": 720,
-      "height": 1566,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
+      "height": 1688,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
+    },
+    {
+      "topic": "finding-your-way-around",
+      "device": "ipad",
+      "title": "Finding your way around",
+      "seconds": 41.8,
+      "bytes": 1708455,
+      "width": 1280,
+      "height": 978,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
+    },
+    {
+      "topic": "folders-and-files",
+      "device": "iphone",
+      "title": "Folders and files",
+      "seconds": 42.3,
+      "bytes": 1646279,
+      "width": 720,
+      "height": 1688,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
     },
     {
       "topic": "folders-and-files",
       "device": "ipad",
       "title": "Folders and files",
-      "seconds": 28.5,
-      "bytes": 1469695,
+      "seconds": 36.0,
+      "bytes": 2033859,
       "width": 1280,
-      "height": 882,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
+      "height": 978,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
     },
     {
       "topic": "getting-to-know-graphite",
       "device": "iphone",
       "title": "Getting to know Graphite",
-      "seconds": 30.6,
-      "bytes": 1972411,
+      "seconds": 41.0,
+      "bytes": 2055335,
       "width": 720,
-      "height": 1566,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
+      "height": 1688,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
     },
     {
       "topic": "getting-to-know-graphite",
       "device": "ipad",
       "title": "Getting to know Graphite",
-      "seconds": 30.2,
-      "bytes": 1709068,
+      "seconds": 40.4,
+      "bytes": 2079164,
       "width": 1280,
-      "height": 882,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
+      "height": 978,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
     },
     {
       "topic": "linking-notes",
       "device": "iphone",
       "title": "Linking notes",
-      "seconds": 19.6,
-      "bytes": 767235,
+      "seconds": 29.0,
+      "bytes": 1853137,
       "width": 720,
-      "height": 1566,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
+      "height": 1688,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
     },
     {
       "topic": "linking-notes",
       "device": "ipad",
       "title": "Linking notes",
-      "seconds": 20.7,
-      "bytes": 819972,
+      "seconds": 28.9,
+      "bytes": 1778961,
       "width": 1280,
-      "height": 882,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
+      "height": 978,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
     },
     {
       "topic": "making-text-look-good",
       "device": "iphone",
       "title": "Making text look good",
-      "seconds": 40.2,
-      "bytes": 1223596,
+      "seconds": 53.5,
+      "bytes": 1927104,
       "width": 720,
-      "height": 1566,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
+      "height": 1688,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
     },
     {
       "topic": "making-text-look-good",
       "device": "ipad",
       "title": "Making text look good",
-      "seconds": 35.9,
-      "bytes": 1260322,
+      "seconds": 51.1,
+      "bytes": 2047527,
       "width": 1280,
-      "height": 882,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
+      "height": 978,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
     },
     {
       "topic": "notebooks-and-pdfs",
       "device": "iphone",
       "title": "Notebooks and PDFs",
-      "seconds": 28.1,
-      "bytes": 1405820,
+      "seconds": 33.5,
+      "bytes": 1690016,
       "width": 720,
-      "height": 1566,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
+      "height": 1688,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
     },
     {
       "topic": "notebooks-and-pdfs",
       "device": "ipad",
       "title": "Notebooks and PDFs",
-      "seconds": 23.9,
-      "bytes": 1423727,
+      "seconds": 27.6,
+      "bytes": 1690703,
       "width": 1280,
-      "height": 882,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
+      "height": 978,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
     },
     {
       "topic": "photos-and-pictures",
       "device": "iphone",
       "title": "Photos and pictures",
-      "seconds": 21.6,
-      "bytes": 672193,
+      "seconds": 28.9,
+      "bytes": 1336424,
       "width": 720,
-      "height": 1566,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
+      "height": 1688,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
     },
     {
       "topic": "photos-and-pictures",
       "device": "ipad",
       "title": "Photos and pictures",
-      "seconds": 21.8,
-      "bytes": 769116,
+      "seconds": 29.2,
+      "bytes": 1589673,
       "width": 1280,
-      "height": 882,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
+      "height": 978,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
     },
     {
       "topic": "tags-and-properties",
       "device": "iphone",
       "title": "Tags and properties",
-      "seconds": 29.3,
-      "bytes": 1537994,
+      "seconds": 41.3,
+      "bytes": 1714289,
       "width": 720,
-      "height": 1566,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
+      "height": 1688,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
     },
     {
       "topic": "tags-and-properties",
       "device": "ipad",
       "title": "Tags and properties",
-      "seconds": 33.0,
-      "bytes": 1375408,
+      "seconds": 43.2,
+      "bytes": 1819597,
       "width": 1280,
-      "height": 882,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
+      "height": 978,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
     },
     {
       "topic": "writing-by-hand",
       "device": "iphone",
       "title": "Writing by hand",
-      "seconds": 23.5,
-      "bytes": 742726,
+      "seconds": 29.4,
+      "bytes": 1100523,
       "width": 720,
-      "height": 1566,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
+      "height": 1688,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
     },
     {
       "topic": "writing-by-hand",
       "device": "ipad",
       "title": "Writing by hand",
-      "seconds": 27.0,
-      "bytes": 771658,
+      "seconds": 33.6,
+      "bytes": 1193622,
       "width": 1280,
-      "height": 882,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
+      "height": 978,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
     },
     {
       "topic": "your-first-note",
       "device": "iphone",
       "title": "Your first note",
-      "seconds": 23.4,
-      "bytes": 886764,
+      "seconds": 30.1,
+      "bytes": 1741249,
       "width": 720,
-      "height": 1566,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
+      "height": 1688,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
     },
     {
       "topic": "your-first-note",
       "device": "ipad",
       "title": "Your first note",
-      "seconds": 27.4,
-      "bytes": 1401895,
+      "seconds": 40.8,
+      "bytes": 2055225,
       "width": 1280,
-      "height": 882,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
+      "height": 978,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
     },
     {
       "topic": "your-own-vault",
       "device": "iphone",
       "title": "Your own vault",
-      "seconds": 16.0,
-      "bytes": 1138466,
+      "seconds": 20.9,
+      "bytes": 1765437,
       "width": 720,
-      "height": 1566,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
+      "height": 1688,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
     },
     {
       "topic": "your-own-vault",
       "device": "ipad",
       "title": "Your own vault",
-      "seconds": 16.1,
-      "bytes": 1143305,
+      "seconds": 21.1,
+      "bytes": 1638919,
       "width": 1280,
-      "height": 882,
-      "commit": "738f2dfaba397eb6c9e86f0ff089c4fb9dff5551"
+      "height": 978,
+      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
     }
   ]
 }
