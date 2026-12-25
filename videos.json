@@ -5,11 +5,11 @@
       "topic": "finding-anything",
       "device": "iphone",
       "title": "Finding anything",
-      "seconds": 29.7,
-      "bytes": 1773762,
+      "seconds": 29.5,
+      "bytes": 1807375,
       "width": 720,
       "height": 1688,
-      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
+      "commit": "5738db746127841511b492cc6877905fc6684ad4"
     },
     {
       "topic": "finding-anything",
@@ -25,11 +25,11 @@
       "topic": "finding-your-way-around",
       "device": "iphone",
       "title": "Finding your way around",
-      "seconds": 29.1,
-      "bytes": 1976707,
+      "seconds": 29.0,
+      "bytes": 1982820,
       "width": 720,
       "height": 1688,
-      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
+      "commit": "5738db746127841511b492cc6877905fc6684ad4"
     },
     {
       "topic": "finding-your-way-around",
@@ -45,11 +45,11 @@
       "topic": "folders-and-files",
       "device": "iphone",
       "title": "Folders and files",
-      "seconds": 42.3,
-      "bytes": 1646279,
+      "seconds": 42.2,
+      "bytes": 2041454,
       "width": 720,
       "height": 1688,
-      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
+      "commit": "5738db746127841511b492cc6877905fc6684ad4"
     },
     {
       "topic": "folders-and-files",
@@ -66,10 +66,10 @@
       "device": "iphone",
       "title": "Getting to know Graphite",
       "seconds": 41.0,
-      "bytes": 2055335,
+      "bytes": 2063674,
       "width": 720,
       "height": 1688,
-      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
+      "commit": "5738db746127841511b492cc6877905fc6684ad4"
     },
     {
       "topic": "getting-to-know-graphite",
@@ -86,10 +86,10 @@
       "device": "iphone",
       "title": "Linking notes",
       "seconds": 29.0,
-      "bytes": 1853137,
+      "bytes": 1723152,
       "width": 720,
       "height": 1688,
-      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
+      "commit": "5738db746127841511b492cc6877905fc6684ad4"
     },
     {
       "topic": "linking-notes",
@@ -105,11 +105,11 @@
       "topic": "making-text-look-good",
       "device": "iphone",
       "title": "Making text look good",
-      "seconds": 53.5,
-      "bytes": 1927104,
+      "seconds": 53.2,
+      "bytes": 1674803,
       "width": 720,
       "height": 1688,
-      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
+      "commit": "5738db746127841511b492cc6877905fc6684ad4"
     },
     {
       "topic": "making-text-look-good",
@@ -125,11 +125,11 @@
       "topic": "notebooks-and-pdfs",
       "device": "iphone",
       "title": "Notebooks and PDFs",
-      "seconds": 33.5,
-      "bytes": 1690016,
+      "seconds": 33.4,
+      "bytes": 1666113,
       "width": 720,
       "height": 1688,
-      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
+      "commit": "5738db746127841511b492cc6877905fc6684ad4"
     },
     {
       "topic": "notebooks-and-pdfs",
@@ -145,11 +145,11 @@
       "topic": "photos-and-pictures",
       "device": "iphone",
       "title": "Photos and pictures",
-      "seconds": 28.9,
-      "bytes": 1336424,
+      "seconds": 29.0,
+      "bytes": 1679103,
       "width": 720,
       "height": 1688,
-      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
+      "commit": "5738db746127841511b492cc6877905fc6684ad4"
     },
     {
       "topic": "photos-and-pictures",
@@ -165,11 +165,11 @@
       "topic": "tags-and-properties",
       "device": "iphone",
       "title": "Tags and properties",
-      "seconds": 41.3,
-      "bytes": 1714289,
+      "seconds": 44.6,
+      "bytes": 1706799,
       "width": 720,
       "height": 1688,
-      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
+      "commit": "5738db746127841511b492cc6877905fc6684ad4"
     },
     {
       "topic": "tags-and-properties",
@@ -185,11 +185,11 @@
       "topic": "writing-by-hand",
       "device": "iphone",
       "title": "Writing by hand",
-      "seconds": 29.4,
-      "bytes": 1100523,
+      "seconds": 29.3,
+      "bytes": 1573820,
       "width": 720,
       "height": 1688,
-      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
+      "commit": "5738db746127841511b492cc6877905fc6684ad4"
     },
     {
       "topic": "writing-by-hand",
@@ -206,10 +206,10 @@
       "device": "iphone",
       "title": "Your first note",
       "seconds": 30.1,
-      "bytes": 1741249,
+      "bytes": 1866862,
       "width": 720,
       "height": 1688,
-      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
+      "commit": "5738db746127841511b492cc6877905fc6684ad4"
     },
     {
       "topic": "your-first-note",
@@ -226,10 +226,10 @@
       "device": "iphone",
       "title": "Your own vault",
       "seconds": 20.9,
-      "bytes": 1765437,
+      "bytes": 1755599,
       "width": 720,
       "height": 1688,
-      "commit": "2562d08dfd0f94482c4bba8c6f8b583949947110"
+      "commit": "5738db746127841511b492cc6877905fc6684ad4"
     },
     {
       "topic": "your-own-vault",
